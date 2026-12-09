@@ -4,7 +4,7 @@ Catálogo web de videojuegos de estilo cyberpunk hecho con **HTML, CSS y JavaScr
 
 **🔗 Web en directo: [raulo9.github.io/web-videojuegos](https://raulo9.github.io/web-videojuegos/)**
 
-Proyecto de clase de 2.º DAW.
+Proyecto de la asignatura de **Diseño de Interfaces Web** (2.º DAW).
 
 ## Páginas
 
